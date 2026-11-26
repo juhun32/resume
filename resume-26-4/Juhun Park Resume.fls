@@ -11,6 +11,8 @@ INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/base/size11.clo
 INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/base/size11.clo
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
+INPUT ./resume.sty
+INPUT resume.sty
 INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/base/latexsym.sty
 INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/base/latexsym.sty
 INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/preprint/fullpage.sty
@@ -142,6 +144,11 @@ OUTPUT Juhun Park Resume.pdf
 INPUT ./Juhun Park Resume.out
 INPUT ./Juhun Park Resume.out
 OUTPUT Juhun Park Resume.out
+INPUT ./sections/contact.tex
+INPUT ./sections/contact.tex
+INPUT ./sections/contact.tex
+INPUT ./sections/contact.tex
+INPUT sections/contact.tex
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmbc7t.tfm
@@ -180,6 +187,11 @@ INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmri7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmri7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmri7t.tfm
+INPUT ./sections/education.tex
+INPUT ./sections/education.tex
+INPUT ./sections/education.tex
+INPUT ./sections/education.tex
+INPUT sections/education.tex
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmrc7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmrc7t.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmr7t.tfm
@@ -194,7 +206,22 @@ INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 INPUT c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmr8c.tfm
+INPUT ./sections/experience.tex
+INPUT ./sections/experience.tex
+INPUT ./sections/experience.tex
+INPUT ./sections/experience.tex
+INPUT sections/experience.tex
+INPUT ./sections/projects.tex
+INPUT ./sections/projects.tex
+INPUT ./sections/projects.tex
+INPUT ./sections/projects.tex
+INPUT sections/projects.tex
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmr7t.tfm
+INPUT ./sections/technical-skills.tex
+INPUT ./sections/technical-skills.tex
+INPUT ./sections/technical-skills.tex
+INPUT ./sections/technical-skills.tex
+INPUT sections/technical-skills.tex
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/ptmbc7t.vf
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmb8r.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmb8r.tfm
@@ -202,9 +229,10 @@ INPUT c:/DevTools/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/enc/dvips/base/8r.enc
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/ptmr7t.vf
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
+INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/zptmcm7t.vf
+INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/symbol/psyr.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/zptmcm7y.vf
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
-INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/symbol/psyr.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/public/rsfs/rsfs10.tfm
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/ptmrc7t.vf
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
@@ -224,6 +252,7 @@ INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
 INPUT Juhun Park Resume.aux
 INPUT ./Juhun Park Resume.out
 INPUT ./Juhun Park Resume.out
+INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb
 INPUT c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmr8a.pfb

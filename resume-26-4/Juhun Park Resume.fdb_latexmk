@@ -1,9 +1,9 @@
 # Fdb version 4
-["pdflatex"] 1788418424.38597 "c:/DevFiles/resume/resume-26-4/Juhun Park Resume.tex" "Juhun Park Resume.pdf" "Juhun Park Resume" 1788418425.55465 0
-  "Juhun Park Resume.aux" 1788418425 673 87f7cc5c47434bbc0db64ec5bc480cd4 "pdflatex"
-  "Juhun Park Resume.out" 1788418425 390 8178769a591dae54593be5dc5893bd68 "pdflatex"
-  "Juhun Park Resume.tex" 1788418423 9806 395e881c5899cdc9f8dfeefc8bf3cc19 ""
-  "c:/DevFiles/resume/resume-26-4/Juhun Park Resume.tex" 1788418423 9806 395e881c5899cdc9f8dfeefc8bf3cc19 ""
+["pdflatex"] 1795701787.30215 "c:/DevFiles/resume/resume-26-4/Juhun Park Resume.tex" "Juhun Park Resume.pdf" "Juhun Park Resume" 1795701788.41851 0
+  "Juhun Park Resume.aux" 1795701788 673 87f7cc5c47434bbc0db64ec5bc480cd4 "pdflatex"
+  "Juhun Park Resume.out" 1795701788 390 8178769a591dae54593be5dc5893bd68 "pdflatex"
+  "Juhun Park Resume.tex" 1795701750 241 9d6bb19434fd621f65c3367812565bc4 ""
+  "c:/DevFiles/resume/resume-26-4/Juhun Park Resume.tex" 1795701750 241 9d6bb19434fd621f65c3367812565bc4 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/enc/dvips/base/8r.enc" 1715517311 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1715517688 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/adobe/symbol/psyr.tfm" 1715520066 1408 5937f58aa508ea2cea4901c07d10f5fe ""
@@ -27,6 +27,7 @@
   "c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/public/latex-fonts/lasy6.tfm" 1715518370 520 4889cce2180234b97cad636b6039c722 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/public/latex-fonts/lasy8.tfm" 1715518370 520 7bb3abb160b19e0ed6ac404bb59052b7 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/tfm/public/rsfs/rsfs10.tfm" 1715519754 688 37338d6ab346c2f1466b29e195316aa4 ""
+  "c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1715516096 35752 024fb6c41858982481f6968b5fc26508 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1715516096 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb" 1715522085 44729 fea0975e20ec51c992338362f05f1146 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmr8a.pfb" 1715522085 46026 687528a208fbfc1f00832bb96cccebbb ""
@@ -37,6 +38,7 @@
   "c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/ptmr8c.vf" 1715522085 3556 8a9a6dcbcd146ef985683f677f4758a6 ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/ptmrc7t.vf" 1715522085 1948 7330aeef3af211edff3b35fb2c12a0fd ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/ptmri7t.vf" 1715522085 1384 a9d8adaf491ce34e5fba99dc7bbe5f39 ""
+  "c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/zptmcm7t.vf" 1715522085 1108 d271d6f9de4122c3f8d3b65666167fac ""
   "c:/DevTools/texlive/2024/texmf-dist/fonts/vf/adobe/times/zptmcm7y.vf" 1715522085 964 5673178ff30617b900214de28ab32b38 ""
   "c:/DevTools/texlive/2024/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1715518898 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "c:/DevTools/texlive/2024/texmf-dist/tex/generic/atbegshi/atbegshi.sty" 1715516305 24708 5584a51a7101caf7e6bbf1fc27d8f7b1 ""
@@ -104,6 +106,12 @@
   "c:/DevTools/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1715522789 5529320 1e38e253f2043953beb7c27bf5fac7e1 ""
   "c:/DevTools/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1715569778 8225306 ccd8ce1a3c306eec7ba595c66ae56a2a ""
   "c:/DevTools/texlive/2024/texmf.cnf" 1715522774 713 e69b156964470283e0530f5060668171 ""
+  "resume.sty" 1795701742 2187 0bdae64899dcdbd6e1b0b328f495f05b ""
+  "sections/contact.tex" 1795699742 312 d2a5daac6beafd6398a133f600b3a1d4 ""
+  "sections/education.tex" 1795699742 525 d7dd55fc92b8555ec5b71c9c21c1bf20 ""
+  "sections/experience.tex" 1795699743 1791 8fe72cd48d8e51112c2c6be544b266e5 ""
+  "sections/projects.tex" 1795699744 3265 bd922274107f626f905bf39ed6db5ee1 ""
+  "sections/technical-skills.tex" 1795699745 703 c18879efdb54b973f0a9893c1e56c6df ""
   (generated)
   "Juhun Park Resume.aux"
   "Juhun Park Resume.log"
