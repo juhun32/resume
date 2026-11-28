@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.5.13)  26 NOV 2026 09:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.5.13)  28 NOV 2026 09:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -319,32 +319,32 @@ Package hyperref Info: Link coloring ON on input line 3.
 
 \big@size=\dimen161
  (./sections/contact.tex
-LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 3.
+LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 4.
  (c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/ot1ztmcm.fd
 File: ot1ztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OT1/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line 3.
+LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line 4.
  (c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/omlztmcm.fd
 File: omlztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OML/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line 3.
+LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line 4.
  (c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/omsztmcm.fd
 File: omsztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line 3.
+LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line 4.
  (c:/DevTools/texlive/2024/texmf-dist/tex/latex/psnfss/omxztmcm.fd
 File: omxztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMX/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for U+lasy on input line 3.
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 4.
  (c:/DevTools/texlive/2024/texmf-dist/tex/latex/base/ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.95> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 3.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 4.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 3.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 4.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 3.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 4.
 ) (./sections/education.tex
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
 (Font)              Font shape `OT1/ptm/b/n' tried instead on input line 8.
@@ -369,11 +369,11 @@ Here is how much of TeX's memory you used:
  585289 words of font info for 88 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  90i,11n,93p,315b,456s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on "build/Juhun Park Resume.pdf" (1 page, 73756 bytes).
+<c:/DevTools/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/DevTools/texlive/2024/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on "build/Juhun Park Resume.pdf" (1 page, 65963 bytes).
 PDF statistics:
- 65 PDF objects out of 1000 (max. 8388607)
- 51 compressed objects within 1 object stream
+ 60 PDF objects out of 1000 (max. 8388607)
+ 48 compressed objects within 1 object stream
  6 named destinations out of 1000 (max. 500000)
  33 words of extra memory for PDF output out of 10000 (max. 10000000)
 
