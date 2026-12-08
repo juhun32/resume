@@ -38,7 +38,8 @@
   company: "ROK Army",
   dates: dates-helper(start-date: "Jun 2026", end-date: "Present"),
 )
-- Led a 4-person team building a reliable, access-conscious Android app for the Capital Defense Command, aligning workflows to unit needs and shipping around operational schedules for 1,000+ users.
+- Led a 4-person team building a health app for the Capital Defense Command gym, aligning workflows to unit needs and shipping around operational schedules for 1,000+ users.
+- Implemented secure store and forward messaging with encryption and offline-first design, enabling 100% uptime in low-connectivity environments.
 
 #work(
   title: "Lead Developer, George Mason University",
@@ -49,7 +50,8 @@
 - Architected a course scheduler with Go/PostgreSQL to ingest and manage 10,000+ university course sections.
 - Automated university data ingestion with a scraping pipeline; utilized GitHub Actions for scheduled ETL tasks.
 // - Facilitated technical workshops covering GitHub workflows, cloud services, and full-stack deployment pipelines.
-- Applied MRV and Forward Checking to prioritize constrained courses and prune conflicts early, cutting search space 80%; automated catalog refreshes with GitHub Actions and led technical workshops.
+- Applied MRV/Forward Checking to prioritize constrained courses & prune conflicts, cutting search space 80%
+// ; automated catalog refreshes with GitHub Actions and led technical workshops.
 
 #work(
   title: "Software Engineer Intern",
@@ -58,7 +60,7 @@
   dates: dates-helper(start-date: "Jun 2025", end-date: "Aug 2025"),
 )
 - Built a SvelteKit/ASP.NET alumni platform for 150 users, maintaining 99.9% uptime on Cloudflare.
-- Query tuning reached sub-5ms p99; Cloudflare/Redis caching offloaded 95% of reads.
+// - Query tuning reached sub-5ms p99; Cloudflare/Redis caching offloaded 95% of reads.
 
 
 == Projects
@@ -78,7 +80,7 @@
   tech-stack: "Go, WebSockets, Docker, OCI (ARM64), Windows API (Shared Memory), React",
 )
 - Engineered a telemetry pipeline in Go to ingest real-time physics data via zero-copy shared memory.
-- Architected a concurrent distribution with WebSockets/goroutines, achieving sub-10ms state synchronization.
+- Architected a concurrent state distribution with WebSockets/goroutines, achieving sub-10ms synchronization.
 - Optimized network efficiency by client-side batching and data aggregation, maintaining zero operational costs.
 
 #project(
